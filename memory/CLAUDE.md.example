@@ -1,0 +1,25 @@
+# Working Memory — Resume Gini
+
+## Session State
+- **Stage**: Uninitialized — run the Initialization phase to get started
+- **Candidate**: [Not set]
+- **Target Roles**: [Not set]
+- **Corpus**: Empty
+- **Page preference**: [Not set — will be prompted before each resume generation]
+
+## Format Spec
+[Not extracted — upload your master resume during initialization to populate this section]
+
+## Content Constraints
+- **Summary**: 300–350 characters (not words)
+- **Bullets (up_to_2_pages)**: Target ≤180 chars, hard cap 3 lines
+- **Bullets (1_page)**: Target ≤120 chars, hard cap 2 lines
+
+## Generation Pipeline Steps
+1. Page count prompt → store `page_preference`
+2. Job posting parse → keyword extraction
+3. Corpus match → story selection
+4. Content generation (summary + bullets within constraints)
+5. Format application (detected_format.json — no substitutions)
+6. **Expert review** — four lenses (formatting / recruiter / hiring manager / coach) → present suggestions → implement approved → rebuild
+7. File output → `/resumes/{Company}/{Role}/{Title}.docx`

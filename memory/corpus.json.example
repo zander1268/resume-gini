@@ -1,0 +1,38 @@
+{
+  "_schema_version": "1.0",
+  "_instructions": "Populated during the Initialization phase. Each story is a verified STAR entry extracted from your resume and supplemental materials. Do not manually edit \u2014 use the Initialization phase to build or extend the corpus.",
+  "candidate": {
+    "name": null,
+    "email": null,
+    "phone": null,
+    "location": null,
+    "linkedin": null
+  },
+  "stories": [
+    {
+      "_example": true,
+      "_note": "Schema reference only \u2014 this entry is replaced during initialization",
+      "story_id": "employer_slug_001",
+      "employer": "Company Name",
+      "role_title": "Your Title",
+      "date_range": "Month YYYY \u2013 Month YYYY",
+      "situation": "What was the context, challenge, or opportunity?",
+      "task": "What were you specifically responsible for?",
+      "action": "What did you do? What methods, tools, or approaches?",
+      "result": "What was the measurable outcome?",
+      "quantified_impact": "e.g. 40% reduction in X, $2M revenue, 3x adoption",
+      "skill_tags": [
+        "tag1",
+        "tag2"
+      ],
+      "theme_tags": [
+        "measurement",
+        "experimentation",
+        "ml",
+        "stakeholder-mgmt"
+      ],
+      "source": "resume | interview_prep | elicitation",
+      "confidence": "confirmed | inferred | estimated"
+    }
+  ]
+}

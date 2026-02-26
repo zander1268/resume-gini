@@ -1,0 +1,56 @@
+{
+  "_schema_version": "1.0",
+  "_instructions": "Auto-extracted by IngestionAgent during Initialization via pdfplumber char-level analysis. Do not manually edit \u2014 re-run initialization if you change your master resume.",
+  "font_family": null,
+  "font_weights": {
+    "name": null,
+    "company": null,
+    "body": null,
+    "bullet_label": null,
+    "bullet_body": null
+  },
+  "font_sizes_pt": {
+    "name": null,
+    "contact": null,
+    "section_header": null,
+    "company_name": null,
+    "role_title": null,
+    "bullet_marker": null,
+    "bullet_body": null
+  },
+  "colors": {
+    "name": null,
+    "body": null,
+    "accent": null
+  },
+  "margins_dxa": {
+    "left": null,
+    "right": null,
+    "top": null,
+    "bottom": null
+  },
+  "page_size_dxa": {
+    "width": null,
+    "height": null
+  },
+  "rules": {
+    "stroke_pt": null,
+    "color": null,
+    "positions": []
+  },
+  "section_headers": {
+    "all_caps": null,
+    "rule_position": null
+  },
+  "bullet": {
+    "character": null,
+    "left_indent_dxa": null,
+    "hanging_indent_dxa": null,
+    "pattern": null
+  },
+  "company_row": {
+    "name_weight": null,
+    "date_alignment": null,
+    "date_weight": null
+  }
+}

@@ -1,0 +1,48 @@
+# ──────────────────────────────────────────────────────────────────
+# PERSONAL DATA — never commit these files to a public repository
+# ──────────────────────────────────────────────────────────────────
+
+# Your STAR story corpus (contains full work history — use corpus.json.example as a reference)
+memory/corpus.json
+
+# Your session working memory (contains your name, roles, preferences — use CLAUDE.md.example as a reference)
+memory/CLAUDE.md
+
+# Generated gap analysis reports (contains personal career analysis)
+memory/gap_reports/*.json
+
+# Cached role ideal profiles (contains tailored analysis)
+memory/role_ideals/*.json
+
+# Generated resume outputs (contains your personal resume content)
+resumes/*/
+
+# Uploaded source files (your original resume and STAR story docs)
+uploads/
+*.pdf
+*.docx
+
+# ──────────────────────────────────────────────────────────────────
+# Keep these tracked (schema/template files — no personal data)
+# ──────────────────────────────────────────────────────────────────
+!memory/gap_reports/.gitkeep
+!memory/gap_reports/gap_report.template.json
+!memory/role_ideals/.gitkeep
+!resumes/.gitkeep
+!templates/detected_format.json
+
+# ──────────────────────────────────────────────────────────────────
+# OS and editor junk
+# ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.log
+node_modules/
+__pycache__/
+.env
+
+# Always track example/template files (contain no personal data)
+!memory/corpus.json.example
+!memory/CLAUDE.md.example
